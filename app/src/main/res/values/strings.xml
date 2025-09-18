@@ -1,0 +1,8 @@
+<resources>
+	<string	name="app_name"	translatable="false">Journal Diary</string>
+	<string name="post_content_edit_hint">\n</string>
+	<string name="post_title_edit_hint">Edit</string>
+	<string name="action_journal" >Journal</string>
+	<string name="action_settings" >Setting</string>
+	<string name="action_logout" >LogOut</string>
+</resources>
